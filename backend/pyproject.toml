@@ -1,0 +1,40 @@
+[tool.poetry]
+name = "assignment-helper-backend"
+version = "0.1.0"
+description = "AI-Powered Academic Writing Assistant — Backend"
+authors = ["You"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = {extras = ["standard"], version = "^0.115.0"}
+uvicorn = {extras = ["standard"], version = "^0.34.0"}
+sqlalchemy = "^2.0.36"
+asyncpg = "^0.30.0"
+alembic = "^1.14.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+python-multipart = "^0.0.18"
+pydantic = {extras = ["email"], version = "^2.10.0"}
+pydantic-settings = "^2.6.0"
+httpx = "^0.28.0"
+openai = "^1.55.0"
+anthropic = "^0.45.0"
+langgraph = "^0.2.0"
+langchain-community = "^0.3.0"
+tavily-python = "^0.5.0"
+PyPDF2 = "^3.0.0"
+python-docx = "^1.1.2"
+spacy = "^3.8.0"
+nltk = "^3.9.0"
+cryptography = "^44.0.0"
+sse-starlette = "^2.2.0"
+greenlet = "^3.1.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+pytest-asyncio = "^0.24.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

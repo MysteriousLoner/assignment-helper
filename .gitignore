@@ -1,0 +1,7 @@
+.env
+.github/
+plan/
+.venv/
+alembic/
+__pycache__/
+node_modules/
